@@ -1,0 +1,13 @@
+<h2>Detalle del producto</h2>
+
+<div *ngIf="producto; else noEncontrado">
+  <h3>{{ producto.nombre }}</h3>
+  <p>{{ producto.descripcion }}</p>
+  <p>Precio: ${{ producto.precio }}</p>
+</div>
+
+<ng-template #noEncontrado>
+  <p>Producto no encontrado.</p>
+</ng-template>
+
+<a routerLink="/productos">Volver a productos</a>
